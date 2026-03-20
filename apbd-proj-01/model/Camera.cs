@@ -8,14 +8,14 @@ public class Camera : Device
     private string? VideoQuality { get; set; }
     private string? CameraType { get; set; }
     
-    public Camera(string modelName) : base(Type, modelName)
+    public Camera(string modelName,float priceForDay, float priceForMonth, float lateFeePriceForDay) : base(Type, modelName , priceForDay, priceForMonth, lateFeePriceForDay)
     {
         this.CameraType = null;
         this.VideoQuality = null;
         this.Megapixels = null;
     }
 
-    public Camera(string modelName, int? megapixels, string? videoQuality, string? cameraType) : base(Type, modelName)
+    public Camera(string modelName, int? megapixels, string? videoQuality, string? cameraType, float priceForDay, float priceForMonth, float lateFeePriceForDay) : base(Type, modelName , priceForDay, priceForMonth, lateFeePriceForDay)
     {
         this.Megapixels = megapixels;
         this.VideoQuality = videoQuality;

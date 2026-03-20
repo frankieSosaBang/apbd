@@ -9,10 +9,18 @@ public abstract class Device
     private readonly DeviceIdentifer id;
     private bool availabityStatus { get; set; }
     private string ModelName { get; set; }
-    
-    public Device(string type, string modelName)
+    private float priceForDay { get; set; }
+    private float priceForMonth {get; set; }
+    private float lateFeePriceForDay { get; set; }
+
+    public Device(string type, string modelName,  float priceForDay, float priceForMonth, float lateFeePriceForDay)
     {
+        
         this.ModelName = modelName;
+        this.priceForDay = priceForDay;
+        this.priceForMonth = priceForMonth;
+        this.lateFeePriceForDay = lateFeePriceForDay;
+        
         availabityStatus = true;
         if (!counter.ContainsKey(type))
         {

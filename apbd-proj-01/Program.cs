@@ -4,10 +4,10 @@ using apbd_proj_01.model;
 
 Console.WriteLine("Hello, World!");
 
-Device proj1 = new Projector("hej");
-Device proj2 = new Projector("hejhej");
-Device proj3 = new Projector("dupa");
-Device proj4 = new Projector("hej");
+Device proj1 = new Projector("hej", 0, 0, 0);
+Device proj2 = new Projector("hejhej", 0, 0, 0);
+Device proj3 = new Projector("dupa", 0, 0, 0);
+Device proj4 = new Projector("hej", 0, 0, 0);
 
 Console.WriteLine(proj1);
 Console.WriteLine(proj2);

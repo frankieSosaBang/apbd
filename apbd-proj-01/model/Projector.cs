@@ -9,14 +9,14 @@ public class Projector : Device
     private  int? Contrast;
 
 
-    public Projector(string modelName) : base(Type, modelName)
+    public Projector(string modelName, float priceForDay, float priceForMonth, float lateFeePriceForDay) : base(Type, modelName,  priceForDay, priceForMonth, lateFeePriceForDay)
     {
         this.Resolution = null;
         this.Brightness = null;
         this.Contrast = null;
     }
 
-    public Projector(string modelName ,int? brightness, int? resolution, int? contrast) : base(Type, modelName)
+    public Projector(string modelName ,int? brightness, int? resolution, int? contrast,float priceForDay, float priceForMonth, float lateFeePriceForDay) : base(Type, modelName, priceForDay, priceForMonth, lateFeePriceForDay)
     {
         this.Resolution = resolution;
         this.Brightness = brightness;
