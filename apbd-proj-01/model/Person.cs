@@ -18,10 +18,12 @@ public class Person
     private string Email { get; set; }
     private string? PhoneNumber { get; set; }
     private string Id { get; set; }
-    PersonType Type { get; set; }
+    public PersonType Type { get; set; }
+    public List<Device> Devices { get; set; }
     
     public Person(PersonType type, string name, string? lastName, string email, string? phoneNumber)
     {
+        this.Devices = new List<Device>();
         this.Type =  type;
         this.Name = name;
         this.LastName = lastName;

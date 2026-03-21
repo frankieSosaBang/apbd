@@ -8,14 +8,14 @@ public class Laptop : Device
     private string? Gpu { get; set; }
     private string? Ram { get; set; }
 
-    Laptop(string modelName, float priceForDay, float priceForMonth, float lateFeePriceForDay) : base(Type, modelName,  priceForDay, priceForMonth, lateFeePriceForDay) 
+    public Laptop(string modelName, float priceForDay, float priceForMonth, float lateFeePriceForDay) : base(Type, modelName,  priceForDay, priceForMonth, lateFeePriceForDay) 
     {
         this.Cpu = null;
         this.Gpu = null;
         this.Ram = null;
     }
 
-    Laptop(string modelName, string? cpu, string? gpu, string? ram, float priceForDay, float priceForMonth, float lateFeePriceForDay) : base(Type, modelName, priceForDay, priceForMonth, lateFeePriceForDay)
+    public Laptop(string modelName, string? cpu, string? gpu, string? ram, float priceForDay, float priceForMonth, float lateFeePriceForDay) : base(Type, modelName, priceForDay, priceForMonth, lateFeePriceForDay)
     {
         this.Cpu = cpu;
         this.Gpu = gpu;
