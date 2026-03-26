@@ -5,8 +5,4 @@ public enum PersonType
     Employee = 100,
     Studnet = 200, 
     Engineer = 300,
-<<<<<<< HEAD
 }
-=======
-}
->>>>>>> service

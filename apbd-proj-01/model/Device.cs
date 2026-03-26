@@ -2,22 +2,6 @@ namespace apbd_proj_01.model;
 
 public abstract class Device
 {
-<<<<<<< HEAD
-    //licznik
-    private static Dictionary<String, int> counter =  new Dictionary<String, int>();
-    public static Dictionary<String, int> Counter { get; set; }
-    
-    private readonly DeviceIdentifer id;
-    private bool availabityStatus { get; set; }
-    private string ModelName { get; set; }
-    private float priceForDay { get; set; }
-    private float priceForMonth {get; set; }
-    private float lateFeePriceForDay { get; set; }
-
-    public Device(string type, string modelName,  float priceForDay, float priceForMonth, float lateFeePriceForDay)
-    {
-        
-=======
     private static Dictionary<string, int> counter = new Dictionary<string, int>();
     public static Dictionary<string, int> Counter => counter;
 
@@ -33,15 +17,10 @@ public abstract class Device
     public Device(string type, string modelName,  float priceForDay, float priceForMonth, float lateFeePriceForDay)
     {
         this.type = type;
->>>>>>> service
         this.ModelName = modelName;
         this.priceForDay = priceForDay;
         this.priceForMonth = priceForMonth;
         this.lateFeePriceForDay = lateFeePriceForDay;
-<<<<<<< HEAD
-        
-=======
->>>>>>> service
         availabityStatus = true;
         if (!counter.ContainsKey(type))
         {
@@ -55,10 +34,6 @@ public abstract class Device
 
     public override string ToString()
     {
-<<<<<<< HEAD
-        return id.ToString();
-=======
-        return $"{type,-16} | {id,-16} | {ModelName,-16} | {(availabityStatus ? "A" : "NA"),-16}";
->>>>>>> service
+        return $"{type,-16}{id,-16}{ModelName,-16}{(availabityStatus ? "A" : "NA"),-16}";
     }
 }
