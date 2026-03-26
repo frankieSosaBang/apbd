@@ -2,17 +2,17 @@ namespace apbd_proj_01.model;
 
 public abstract class Device
 {
-    //licznik
-    private static Dictionary<String, int> counter =  new Dictionary<String, int>();
-    public static Dictionary<String, int> Counter { get; set; }
+    private static Dictionary<string, int> counter = new Dictionary<string, int>();
+    public static Dictionary<string, int> Counter => counter;
 
     private string type { get; set; }
     private readonly DeviceIdentifer id;
     public bool availabityStatus { get; set; }
-    private string ModelName { get; set; }
+    public string ModelName { get; private set; }
     public float priceForDay { get; set; }
-    private float priceForMonth {get; set; }
-    private float lateFeePriceForDay { get; set; }
+    private float priceForMonth { get; set; }
+    public float lateFeePriceForDay { get; private set; }
+    public string Id => id.ToString();
 
     public Device(string type, string modelName,  float priceForDay, float priceForMonth, float lateFeePriceForDay)
     {
@@ -21,7 +21,6 @@ public abstract class Device
         this.priceForDay = priceForDay;
         this.priceForMonth = priceForMonth;
         this.lateFeePriceForDay = lateFeePriceForDay;
-        this.
         availabityStatus = true;
         if (!counter.ContainsKey(type))
         {

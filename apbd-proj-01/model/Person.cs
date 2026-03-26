@@ -13,11 +13,11 @@ public class Person
         }
     }
     
-    private string Name { get; set; }
-    private string? LastName { get; set; }
-    private string Email { get; set; }
-    private string? PhoneNumber { get; set; }
-    private string Id { get; set; }
+    public string Name { get; private set; }
+    public string? LastName { get; private set; }
+    public string Email { get; private set; }
+    public string? PhoneNumber { get; private set; }
+    public string Id { get; private set; }
     public PersonType Type { get; set; }
     public List<Device> Devices { get; set; }
     

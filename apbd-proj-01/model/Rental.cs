@@ -9,11 +9,13 @@ public enum RentalStatus
 
 public class Rental
 {
-    private RentalStatus status { get; set; }
-    private Person person { get; set; }
+    public RentalStatus status { get; private set; }
+    public Person person { get; private set; }
     public Device device { get; set; }
-    private DateTime startDate { get; set; }
+    public DateTime startDate { get; private set; }
     public DateTime EndDate { get; set; }
+    public DateTime? ReturnDate { get; private set; }
+    public bool IsActive => status == RentalStatus.InProgress;
 
 
     public Rental(Person person, Device device, DateTime startDate, DateTime endDate)
@@ -22,5 +24,12 @@ public class Rental
         this.device = device;
         this.startDate = startDate;
         this.EndDate = endDate;
+        this.status = startDate > DateTime.Now ? RentalStatus.InFuture : RentalStatus.InProgress;
+    }
+
+    public void Complete(DateTime returnDate)
+    {
+        ReturnDate = returnDate;
+        status = RentalStatus.Completed;
     }
 }
